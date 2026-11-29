@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-29T16:11:09.815269+00:00",
+  "updatedAt": "2026-11-29T16:21:10.967400+00:00",
   "totalRooms": 8,
   "activeRooms": 8,
-  "totalPlayers": 48,
+  "totalPlayers": 43,
   "rooms": [
     {
       "ip": "51.91.101.151",
@@ -21,8 +21,8 @@
     {
       "ip": "51.91.101.151",
       "port": 10800,
-      "name": "SokuLobbies Public Vanilla Lobby \u0002",
-      "online": 2,
+      "name": "SokuLobbies Public Vanilla Lobby \u0001",
+      "online": 1,
       "capacity": 32
     },
     {
@@ -43,7 +43,7 @@
       "ip": "43.136.23.115",
       "port": 6002,
       "name": "[CN 1] WIKI.514.LIVE",
-      "online": 43,
+      "online": 38,
       "capacity": 108
     },
     {
@@ -57,7 +57,7 @@
       "ip": "51.161.34.159",
       "port": 18000,
       "name": "Lebanese Grill & Karaoke Bar",
-      "online": 2,
+      "online": 3,
       "capacity": 24
     }
   ]
