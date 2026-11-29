@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-29T08:11:14.127380+00:00",
+  "updatedAt": "2026-11-29T08:21:10.377305+00:00",
   "totalRooms": 8,
   "activeRooms": 8,
-  "totalPlayers": 94,
+  "totalPlayers": 74,
   "rooms": [
     {
       "ip": "51.91.101.151",
@@ -50,14 +50,14 @@
       "ip": "43.136.23.115",
       "port": 6002,
       "name": "[CN 1] WIKI.514.LIVE",
-      "online": 79,
+      "online": 62,
       "capacity": 108
     },
     {
       "ip": "43.136.23.115",
       "port": 6008,
-      "name": "[CN 2]请更新大厅0.7.7版本l\u000f",
-      "online": 15,
+      "name": "[CN 2]请更新大厅0.7.7版本l",
+      "online": 12,
       "capacity": 108
     }
   ]
