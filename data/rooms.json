@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-01T07:01:14.162831+00:00",
+  "updatedAt": "2026-12-01T07:11:17.434027+00:00",
   "totalRooms": 9,
   "activeRooms": 8,
-  "totalPlayers": 38,
+  "totalPlayers": 40,
   "rooms": [
     {
       "ip": "51.91.101.151",
       "port": 10802,
       "name": "Clan War Lobby",
-      "online": 3,
+      "online": 2,
       "capacity": 48
     },
     {
@@ -49,8 +49,8 @@
     {
       "ip": "43.136.23.115",
       "port": 6008,
-      "name": "[CN 2]请更新大厅0.7.7版本l",
-      "online": 32,
+      "name": "[CN 2]请更新大厅0.7.7版本l#",
+      "online": 35,
       "capacity": 108
     },
     {
