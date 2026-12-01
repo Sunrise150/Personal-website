@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-01T20:31:13.301937+00:00",
+  "updatedAt": "2026-12-01T20:41:13.220511+00:00",
   "totalRooms": 9,
   "activeRooms": 9,
-  "totalPlayers": 7,
+  "totalPlayers": 2,
   "rooms": [
     {
       "ip": "51.91.101.151",
@@ -64,7 +64,7 @@
       "ip": "178.174.147.208",
       "port": 9001,
       "name": "Touhou Sweden - Weekly Lobbies",
-      "online": 5,
+      "online": 0,
       "capacity": 15
     }
   ]
