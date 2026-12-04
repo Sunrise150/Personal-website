@@ -26,6 +26,78 @@
   let bigDictKeys = null;  // 排序后的 key 数组（最长优先匹配）
   let markdownCache = {};
 
+  /* ============ 模糊匹配工具集 ============ */
+
+  // 1. 清洗：去掉语气助词、标点、重复字折叠
+  //    "你好哦～！" → "你好"  |  "好好好" → "好"  |  "在吗啊啊啊" → "在吗"
+  const PARTICLES = /[哦啊呀呢啦叭呗吧哈哇呜唉哎嗯哟咯咧啵噻嚜咩嘛啰嗬咧嘞]/g;
+  const PUNCT = /[\s，。！？、；：""''「」（）《》【】~～!?,.;:()\[\]<>\/\\|@#$%^&*+=\-_`~·…—]/g;
+  function fuzzyClean(s) {
+    let t = String(s).toLowerCase().trim();
+    t = t.replace(PUNCT, '');       // 去标点
+    t = t.replace(PARTICLES, '');   // 去语气助词
+    // 折叠连续重复字："哈哈哈哈" → "哈"  "好好好好" → "好"
+    t = t.replace(/(.)\1{2,}/g, '$1');
+    return t;
+  }
+
+  // 2. Levenshtein 编辑距离（中文按字符算）
+  function levenshtein(a, b) {
+    if (a === b) return 0;
+    if (!a.length) return b.length;
+    if (!b.length) return a.length;
+    const m = a.length, n = b.length;
+    const dp = new Array(n + 1);
+    for (let j = 0; j <= n; j++) dp[j] = j;
+    for (let i = 1; i <= m; i++) {
+      let prev = dp[0];
+      dp[0] = i;
+      for (let j = 1; j <= n; j++) {
+        const tmp = dp[j];
+        dp[j] = a[i - 1] === b[j - 1] ? prev
+          : 1 + Math.min(prev, dp[j - 1], dp[j]);
+        prev = tmp;
+      }
+    }
+    return dp[n];
+  }
+
+  // 3. 字符 n-gram 重叠度（做短字符串相似度）
+  //    "你好呀" 和 "你好哦" → bigram {"你好", "好呀"} vs {"你好", "好哦"} → 0.5
+  function ngramSim(a, b, n) {
+    if (!a || !b) return 0;
+    const ga = new Set();
+    const gb = new Set();
+    for (let i = 0; i <= a.length - n; i++) ga.add(a.substr(i, n));
+    for (let i = 0; i <= b.length - n; i++) gb.add(b.substr(i, n));
+    let inter = 0;
+    ga.forEach(x => { if (gb.has(x)) inter++; });
+    const uni = ga.size + gb.size - inter;
+    return uni === 0 ? 0 : inter / uni;
+  }
+
+  // 4. 综合相似度（0~1）
+  //    长度 ≤ 2 用编辑距离，长度 > 2 结合 bigram + 编辑距离
+  function similarity(userStr, key) {
+    const u = fuzzyClean(userStr);
+    const k = fuzzyClean(key);
+    if (!u || !k) return 0;
+    if (u === k) return 1;
+    // 包含关系直接高相似度
+    if (u.includes(k) || k.includes(u)) return 0.85;
+    const maxLen = Math.max(u.length, k.length);
+    const dist = levenshtein(u, k);
+    // 编辑距离归一化
+    const levSim = 1 - dist / Math.max(maxLen, 1);
+    if (maxLen <= 2) {
+      // 短字符串（1-2字）严格用编辑距离
+      return levSim;
+    }
+    // 长字符串：bigram 权重 0.6 + levenshtein 权重 0.4
+    const biSim = ngramSim(u, k, 2);
+    return biSim * 0.6 + levSim * 0.4;
+  }
+
   // ==== 加载大词库（三个词库合并） ====
   async function loadBigDict() {
     if (bigDictCache) return bigDictCache;
@@ -46,10 +118,11 @@
     }
   }
 
-  // ==== 大词库匹配（精确 + 最长前缀） ====
+  // ==== 大词库匹配（精确 → 包含 → 模糊） ====
   function matchBigDict(userMsg, dict) {
     const text = String(userMsg).trim();
     if (!text || !bigDictKeys) return null;
+    const cleaned = fuzzyClean(text);
     // 1. 完全相等匹配
     if (dict[text]) {
       const arr = dict[text];
@@ -67,6 +140,27 @@
           const valid = arr.filter(s => s && String(s).trim());
           if (valid.length > 0) return valid[Math.floor(Math.random() * valid.length)];
         }
+      }
+    }
+    // 3. 模糊匹配（相似度过阈值）—— 取最高分
+    let bestScore = 0;
+    let bestKey = null;
+    // 长度短的 key 更严格，长的更宽松
+    // threshold: key≤2字 要 0.90, 3-5字 要 0.80, ≥6字 要 0.72
+    for (const key of bigDictKeys) {
+      if (key.length < 2 || text.length < 2) continue;
+      const sim = similarity(cleaned, key);
+      const thr = key.length <= 2 ? 0.90 : key.length <= 5 ? 0.80 : 0.72;
+      if (sim > bestScore && sim >= thr) {
+        bestScore = sim;
+        bestKey = key;
+      }
+    }
+    if (bestKey) {
+      const arr = dict[bestKey];
+      if (Array.isArray(arr) && arr.length > 0) {
+        const valid = arr.filter(s => s && String(s).trim());
+        if (valid.length > 0) return valid[Math.floor(Math.random() * valid.length)];
       }
     }
     return null;
@@ -118,7 +212,7 @@
   // ==== 简单中文分词（仅用于文章检索） ====
   function tokenize(text) {
     if (!text) return [];
-    const lower = String(text).toLowerCase();
+    const lower = fuzzyClean(text);  // 先用模糊清洗（去语气词、标点）
     const cleaned = lower.replace(/[^\u4e00-\u9fa5a-z0-9\s]/g, ' ');
     const tokens = [];
     const enWords = cleaned.match(/[a-z][a-z0-9]+/g) || [];
@@ -133,10 +227,12 @@
     return [...new Set(tokens)];
   }
 
-  // ==== 自定义词库匹配（关键词任一命中） ====
+  // ==== 自定义词库匹配（包含 → 模糊） ====
+  // 自定义词库关键词较短、精确性要求高，模糊匹配阈值更严格
   function matchDict(userMsg, dict) {
     const text = String(userMsg).toLowerCase().trim();
     if (!text) return null;
+    // 第一遍：精确包含（快速命中）
     for (const item of dict) {
       if (!item.keywords || !Array.isArray(item.keywords)) continue;
       for (const kw of item.keywords) {
@@ -144,7 +240,21 @@
         if (k && text.includes(k)) return item;
       }
     }
-    return null;
+    // 第二遍：模糊匹配（相似度 ≥ 0.85）
+    const cleaned = fuzzyClean(text);
+    let best = null;
+    let bestScore = 0;
+    for (const item of dict) {
+      if (!item.keywords || !Array.isArray(item.keywords)) continue;
+      for (const kw of item.keywords) {
+        const sim = similarity(cleaned, String(kw));
+        if (sim > bestScore && sim >= 0.85) {
+          bestScore = sim;
+          best = item;
+        }
+      }
+    }
+    return best;
   }
 
   // ==== 给文章打分 ====
