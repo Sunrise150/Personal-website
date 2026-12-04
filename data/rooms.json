@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T15:01:10.023104+00:00",
+  "updatedAt": "2026-12-04T15:11:10.158062+00:00",
   "totalRooms": 8,
   "activeRooms": 8,
   "totalPlayers": 120,
@@ -43,21 +43,21 @@
       "ip": "43.136.23.115",
       "port": 6008,
       "name": "[CN 2]请更新大厅0.7.7版本l",
-      "online": 28,
+      "online": 32,
       "capacity": 108
     },
     {
       "ip": "43.136.23.115",
       "port": 6002,
       "name": "[CN 1] WIKI.514.LIVE",
-      "online": 88,
+      "online": 85,
       "capacity": 108
     },
     {
       "ip": "51.161.34.159",
       "port": 18000,
       "name": "Lebanese Grill & Karaoke Bar",
-      "online": 4,
+      "online": 3,
       "capacity": 24
     }
   ]
