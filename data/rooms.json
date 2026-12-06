@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T06:51:11.228596+00:00",
+  "updatedAt": "2026-12-06T07:01:09.741896+00:00",
   "totalRooms": 8,
   "activeRooms": 8,
-  "totalPlayers": 79,
+  "totalPlayers": 75,
   "rooms": [
     {
       "ip": "51.91.101.151",
@@ -42,8 +42,8 @@
     {
       "ip": "43.136.23.115",
       "port": 6008,
-      "name": "[CN 2]请更新大厅0.7.7版本l\b",
-      "online": 8,
+      "name": "[CN 2]请更新大厅0.7.7版本l\u0004",
+      "online": 4,
       "capacity": 108
     },
     {
