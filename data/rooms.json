@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T09:51:11.076939+00:00",
+  "updatedAt": "2026-12-06T10:01:12.890771+00:00",
   "totalRooms": 8,
   "activeRooms": 8,
-  "totalPlayers": 55,
+  "totalPlayers": 53,
   "rooms": [
     {
       "ip": "51.91.101.151",
@@ -21,8 +21,8 @@
     {
       "ip": "51.91.101.151",
       "port": 10800,
-      "name": "SokuLobbies Public Vanilla Lobby \u0002",
-      "online": 2,
+      "name": "SokuLobbies Public Vanilla Lobby",
+      "online": 0,
       "capacity": 32
     },
     {
