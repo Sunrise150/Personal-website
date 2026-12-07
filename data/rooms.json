@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-07T00:31:09.940354+00:00",
+  "updatedAt": "2026-12-07T00:41:11.987641+00:00",
   "totalRooms": 8,
   "activeRooms": 8,
-  "totalPlayers": 3,
+  "totalPlayers": 2,
   "rooms": [
     {
       "ip": "51.91.101.151",
@@ -57,7 +57,7 @@
       "ip": "51.161.34.159",
       "port": 18000,
       "name": "Lebanese Grill & Karaoke Bar",
-      "online": 1,
+      "online": 0,
       "capacity": 24
     }
   ]
