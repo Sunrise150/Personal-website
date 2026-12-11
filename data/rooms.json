@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-11T03:01:10.716674+00:00",
+  "updatedAt": "2026-12-11T03:11:09.949577+00:00",
   "totalRooms": 8,
   "activeRooms": 8,
-  "totalPlayers": 12,
+  "totalPlayers": 10,
   "rooms": [
     {
       "ip": "51.91.101.151",
@@ -50,7 +50,7 @@
       "ip": "43.136.23.115",
       "port": 6002,
       "name": "[CN 1] WIKI.514.LIVE",
-      "online": 12,
+      "online": 10,
       "capacity": 108
     },
     {
