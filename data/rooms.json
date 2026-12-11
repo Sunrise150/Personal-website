@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-11T21:21:09.972125+00:00",
+  "updatedAt": "2026-12-11T21:31:12.671496+00:00",
   "totalRooms": 8,
   "activeRooms": 8,
-  "totalPlayers": 0,
+  "totalPlayers": 2,
   "rooms": [
     {
       "ip": "51.91.101.151",
@@ -36,7 +36,7 @@
       "ip": "94.103.3.82",
       "port": 10800,
       "name": "Ru | Melon lobby",
-      "online": 0,
+      "online": 2,
       "capacity": 24
     },
     {
