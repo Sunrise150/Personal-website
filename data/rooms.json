@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-12T02:51:12.285624+00:00",
+  "updatedAt": "2026-12-12T03:01:16.276761+00:00",
   "totalRooms": 9,
   "activeRooms": 8,
-  "totalPlayers": 28,
+  "totalPlayers": 40,
   "rooms": [
     {
       "ip": "51.91.101.151",
@@ -21,8 +21,8 @@
     {
       "ip": "51.91.101.151",
       "port": 10800,
-      "name": "SokuLobbies Public Vanilla Lobby",
-      "online": 0,
+      "name": "SokuLobbies Public Vanilla Lobby \u0002",
+      "online": 2,
       "capacity": 32
     },
     {
@@ -42,15 +42,15 @@
     {
       "ip": "43.136.23.115",
       "port": 6008,
-      "name": "[CN 2]请更新大厅0.7.7版本l",
-      "online": 28,
+      "name": "[CN 2]请更新大厅0.7.7版本l$",
+      "online": 36,
       "capacity": 108
     },
     {
       "ip": "43.136.23.115",
       "port": 6002,
       "name": "[CN 1] WIKI.514.LIVE",
-      "online": 0,
+      "online": 2,
       "capacity": 108
     },
     {
@@ -62,7 +62,7 @@
     },
     {
       "ip": "43.136.23.115",
-      "port": 34044,
+      "port": 64512,
       "name": "无法获取",
       "online": 0,
       "capacity": 0
