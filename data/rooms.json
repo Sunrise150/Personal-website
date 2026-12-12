@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:21:13.986392+00:00",
+  "updatedAt": "2026-12-12T19:31:08.645302+00:00",
   "totalRooms": 8,
   "activeRooms": 8,
   "totalPlayers": 14,
@@ -21,8 +21,8 @@
     {
       "ip": "51.91.101.151",
       "port": 10800,
-      "name": "SokuLobbies Public Vanilla Lobby \u0002",
-      "online": 2,
+      "name": "SokuLobbies Public Vanilla Lobby \u0004",
+      "online": 4,
       "capacity": 32
     },
     {
@@ -43,7 +43,7 @@
       "ip": "43.136.23.115",
       "port": 6008,
       "name": "[CN 2]请更新大厅0.7.7版本l",
-      "online": 12,
+      "online": 10,
       "capacity": 108
     },
     {
