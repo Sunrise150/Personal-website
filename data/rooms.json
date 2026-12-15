@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-15T11:21:11.335605+00:00",
-  "totalRooms": 7,
-  "activeRooms": 7,
-  "totalPlayers": 53,
+  "updatedAt": "2026-12-15T11:31:16.230664+00:00",
+  "totalRooms": 8,
+  "activeRooms": 8,
+  "totalPlayers": 51,
   "rooms": [
     {
       "ip": "51.91.101.151",
       "port": 10802,
       "name": "Clan War Lobby",
-      "online": 0,
+      "online": 2,
       "capacity": 48
     },
     {
@@ -36,7 +36,7 @@
       "ip": "94.103.3.82",
       "port": 10800,
       "name": "Ru | Melon lobby",
-      "online": 0,
+      "online": 2,
       "capacity": 24
     },
     {
@@ -50,8 +50,15 @@
       "ip": "43.136.23.115",
       "port": 6002,
       "name": "[CN 1] WIKI.514.LIVE",
-      "online": 50,
+      "online": 44,
       "capacity": 108
+    },
+    {
+      "ip": "51.161.34.159",
+      "port": 18000,
+      "name": "Lebanese Grill & Karaoke Bar",
+      "online": 0,
+      "capacity": 24
     }
   ]
 }
