@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-15T23:51:10.482498+00:00",
-  "totalRooms": 9,
-  "activeRooms": 9,
-  "totalPlayers": 2,
+  "updatedAt": "2026-12-16T00:01:21.363085+00:00",
+  "totalRooms": 8,
+  "activeRooms": 7,
+  "totalPlayers": 4,
   "rooms": [
     {
       "ip": "51.91.101.151",
@@ -35,9 +35,9 @@
     {
       "ip": "94.103.3.82",
       "port": 10800,
-      "name": "Ru | Melon lobby",
+      "name": "无法获取",
       "online": 0,
-      "capacity": 24
+      "capacity": 0
     },
     {
       "ip": "43.136.23.115",
@@ -50,7 +50,7 @@
       "ip": "43.136.23.115",
       "port": 6002,
       "name": "[CN 1] WIKI.514.LIVE",
-      "online": 0,
+      "online": 2,
       "capacity": 108
     },
     {
@@ -59,13 +59,6 @@
       "name": "Lebanese Grill & Karaoke Bar",
       "online": 0,
       "capacity": 24
-    },
-    {
-      "ip": "178.174.147.208",
-      "port": 9001,
-      "name": "Touhou Sweden - Weekly Lobbies",
-      "online": 0,
-      "capacity": 15
     }
   ]
 }
