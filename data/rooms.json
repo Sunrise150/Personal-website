@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-20T11:41:14.777805+00:00",
+  "updatedAt": "2026-12-20T11:51:12.964988+00:00",
   "totalRooms": 8,
   "activeRooms": 8,
-  "totalPlayers": 76,
+  "totalPlayers": 75,
   "rooms": [
     {
       "ip": "51.91.101.151",
       "port": 10802,
       "name": "Clan War Lobby",
-      "online": 2,
+      "online": 0,
       "capacity": 48
     },
     {
@@ -21,8 +21,8 @@
     {
       "ip": "51.91.101.151",
       "port": 10800,
-      "name": "SokuLobbies Public Vanilla Lobby",
-      "online": 0,
+      "name": "SokuLobbies Public Vanilla Lobby \u0001",
+      "online": 1,
       "capacity": 32
     },
     {
