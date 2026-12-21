@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T20:11:15.545952+00:00",
+  "updatedAt": "2026-12-21T20:21:15.453997+00:00",
   "totalRooms": 8,
   "activeRooms": 8,
-  "totalPlayers": 4,
+  "totalPlayers": 3,
   "rooms": [
     {
       "ip": "51.91.101.151",
@@ -50,14 +50,14 @@
       "ip": "51.161.34.159",
       "port": 18000,
       "name": "Lebanese Grill & Karaoke Bar",
-      "online": 0,
+      "online": 1,
       "capacity": 24
     },
     {
       "ip": "94.103.3.82",
       "port": 10800,
       "name": "Ru | Melon lobby",
-      "online": 2,
+      "online": 0,
       "capacity": 24
     }
   ]
