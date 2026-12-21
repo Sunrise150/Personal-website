@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T20:01:36.764176+00:00",
+  "updatedAt": "2026-12-21T20:11:15.545952+00:00",
   "totalRooms": 8,
   "activeRooms": 8,
-  "totalPlayers": 0,
+  "totalPlayers": 4,
   "rooms": [
     {
       "ip": "51.91.101.151",
@@ -15,7 +15,7 @@
       "ip": "51.91.101.151",
       "port": 10801,
       "name": "SokuLobbies Public Tag Lobby",
-      "online": 0,
+      "online": 2,
       "capacity": 32
     },
     {
@@ -57,7 +57,7 @@
       "ip": "94.103.3.82",
       "port": 10800,
       "name": "Ru | Melon lobby",
-      "online": 0,
+      "online": 2,
       "capacity": 24
     }
   ]
