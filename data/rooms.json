@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22T23:51:16.987278+00:00",
-  "totalRooms": 9,
-  "activeRooms": 9,
+  "updatedAt": "2026-12-23T00:01:13.809680+00:00",
+  "totalRooms": 8,
+  "activeRooms": 8,
   "totalPlayers": 6,
   "rooms": [
     {
@@ -52,13 +52,6 @@
       "name": "Lebanese Grill & Karaoke Bar",
       "online": 0,
       "capacity": 24
-    },
-    {
-      "ip": "178.174.147.208",
-      "port": 9001,
-      "name": "Touhou Sweden - Weekly Lobbies",
-      "online": 0,
-      "capacity": 15
     },
     {
       "ip": "94.103.3.82",
