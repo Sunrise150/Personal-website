@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T10:51:18.443419+00:00",
+  "updatedAt": "2026-12-24T11:01:14.605579+00:00",
   "totalRooms": 7,
-  "activeRooms": 6,
-  "totalPlayers": 57,
+  "activeRooms": 7,
+  "totalPlayers": 61,
   "rooms": [
     {
       "ip": "51.91.101.151",
@@ -35,23 +35,23 @@
     {
       "ip": "43.136.23.115",
       "port": 6008,
-      "name": "[CN 2]请更新大厅0.7.7版本l\u0004",
-      "online": 4,
+      "name": "[CN 2]请更新大厅0.7.7版本l\u0002",
+      "online": 2,
       "capacity": 108
     },
     {
       "ip": "43.136.23.115",
       "port": 6002,
       "name": "[CN 1] WIKI.514.LIVE",
-      "online": 53,
+      "online": 59,
       "capacity": 108
     },
     {
       "ip": "94.103.3.82",
       "port": 10800,
-      "name": "无法获取",
+      "name": "Ru | Melon lobby",
       "online": 0,
-      "capacity": 0
+      "capacity": 24
     }
   ]
 }
