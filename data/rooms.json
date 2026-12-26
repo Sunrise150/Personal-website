@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:51:23.204960+00:00",
+  "updatedAt": "2026-12-26T20:01:18.199471+00:00",
   "totalRooms": 8,
   "activeRooms": 8,
   "totalPlayers": 4,
@@ -33,13 +33,6 @@
       "capacity": 32
     },
     {
-      "ip": "94.103.3.82",
-      "port": 10800,
-      "name": "Ru | Melon lobby",
-      "online": 0,
-      "capacity": 24
-    },
-    {
       "ip": "51.161.34.159",
       "port": 18000,
       "name": "Lebanese Grill & Karaoke Bar",
@@ -59,6 +52,13 @@
       "name": "[CN 2]请更新0.7.7.3版本",
       "online": 0,
       "capacity": 108
+    },
+    {
+      "ip": "94.103.3.82",
+      "port": 10800,
+      "name": "Ru | Melon lobby",
+      "online": 0,
+      "capacity": 24
     }
   ]
 }
