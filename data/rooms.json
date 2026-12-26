@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-26T13:51:17.620922+00:00",
+  "updatedAt": "2026-12-26T14:01:15.472422+00:00",
   "totalRooms": 9,
   "activeRooms": 9,
-  "totalPlayers": 111,
+  "totalPlayers": 114,
   "rooms": [
     {
       "ip": "51.91.101.151",
       "port": 10802,
       "name": "Clan War Lobby",
-      "online": 0,
+      "online": 2,
       "capacity": 48
     },
     {
@@ -21,8 +21,8 @@
     {
       "ip": "51.91.101.151",
       "port": 10800,
-      "name": "SokuLobbies Public Vanilla Lobby \u0004",
-      "online": 4,
+      "name": "SokuLobbies Public Vanilla Lobby \u0006",
+      "online": 6,
       "capacity": 32
     },
     {
@@ -35,15 +35,15 @@
     {
       "ip": "43.136.23.115",
       "port": 6008,
-      "name": "[CN 2]请更新大厅0.7.7版本l\u0014",
-      "online": 20,
+      "name": "[CN 2]请更新大厅0.7.7版本l\u000f",
+      "online": 15,
       "capacity": 108
     },
     {
       "ip": "43.136.23.115",
       "port": 6002,
       "name": "[CN 1] WIKI.514.LIVE",
-      "online": 87,
+      "online": 91,
       "capacity": 108
     },
     {
