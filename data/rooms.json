@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-02T12:11:12.848776+00:00",
+  "updatedAt": "2027-01-02T12:21:11.309961+00:00",
   "totalRooms": 8,
   "activeRooms": 8,
-  "totalPlayers": 107,
+  "totalPlayers": 100,
   "rooms": [
     {
       "ip": "51.91.101.151",
@@ -21,8 +21,8 @@
     {
       "ip": "51.91.101.151",
       "port": 10800,
-      "name": "SokuLobbies Public Vanilla Lobby \u0002",
-      "online": 2,
+      "name": "SokuLobbies Public Vanilla Lobby",
+      "online": 0,
       "capacity": 32
     },
     {
@@ -36,7 +36,7 @@
       "ip": "43.136.23.115",
       "port": 6003,
       "name": "[CN 1] WIKI.514.LIVE",
-      "online": 19,
+      "online": 14,
       "capacity": 108
     },
     {
