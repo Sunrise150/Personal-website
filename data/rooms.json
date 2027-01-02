@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-02T02:31:09.821700+00:00",
+  "updatedAt": "2027-01-02T02:41:09.743677+00:00",
   "totalRooms": 8,
   "activeRooms": 8,
-  "totalPlayers": 34,
+  "totalPlayers": 33,
   "rooms": [
     {
       "ip": "51.91.101.151",
@@ -15,7 +15,7 @@
       "ip": "51.91.101.151",
       "port": 10801,
       "name": "SokuLobbies Public Tag Lobby",
-      "online": 2,
+      "online": 0,
       "capacity": 32
     },
     {
@@ -50,7 +50,7 @@
       "ip": "43.136.23.115",
       "port": 6006,
       "name": "[CN 2]新年快乐",
-      "online": 30,
+      "online": 31,
       "capacity": 108
     },
     {
